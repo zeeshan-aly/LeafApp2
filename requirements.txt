@@ -1,0 +1,4 @@
+tensorflow>=2.13.0
+tensorflow-hub>=0.13.0
+numpy>=1.21.0
+requests>=2.31.0 
